@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ockham Bayes is an independent, multidisciplinary international advisory firm grounded in science, policy and implementation.">
+<meta name="theme-color" content="#f5f3eb">
+<title>Ockham Bayes — Independent Advisory</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="assets/editorial.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/headings.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/sans.woff" as="font" type="font/woff" crossorigin>
+<script defer src="script.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+ <div class="wrap masthead-inner">
+   <a class="wordmark" href="#top" aria-label="Ockham Bayes home"><span>Ockham</span> <span>Bayes</span></a>
+   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu<span class="menu-lines" aria-hidden="true"></span></button>
+   <nav id="nav" aria-label="Main navigation">
+     <a href="#capabilities">What we deliver</a>
+     <a href="#clients">Who we work with</a>
+     <a href="#about">About us</a>
+     <a href="#contact">Contact</a>
+   </nav>
+ </div>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-stage">
+      <!-- Hero photo: Queensland, Australia on Unsplash, licensed for commercial use: https://unsplash.com/photos/brisbane-skyline-and-river-at-sunset-Y6yDS-LoK6s/ ; https://unsplash.com/license -->
+      <figure class="hero-photo"><img src="assets/brisbane-river.webp" width="2400" height="1266" alt="Aerial photograph of Brisbane’s commercial district, bridges, roads and riverfront parkland at golden hour." fetchpriority="high"></figure>
+      <div class="hero-heading"><h1 id="hero-title"><span>Clear thinking</span> <span>for complex</span> <span>decisions.</span></h1><span class="hero-keyline" aria-hidden="true"></span></div>
+    </div>
+    <div class="hero-deck">
+      <p class="lead">An independent, multidisciplinary international advisory firm grounded in science, policy and implementation.</p>
+      <div class="deck-detail">
+        <p>We help businesses and institutions assess risks and opportunities, develop effective strategies, and translate evidence into action, drawing on expertise in environment, climate, health and sustainability.</p>
+        <a class="conversation-link" href="#contact">Start a conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap capabilities section" id="capabilities" aria-labelledby="capabilities-title">
+    <div class="section-side"><h2 id="capabilities-title">What we<br class="wide-break"> deliver</h2></div>
+    <div class="capability-index">
+      <article class="capability">
+        <h3>Assessments &amp; Insights</h3>
+        <p>Environmental and health impact assessments, climate risk and opportunity analysis, and evidence to inform decisions.</p>
+      </article>
+      <article class="capability">
+        <h3>Strategy &amp; Planning</h3>
+        <p>Organizational strategies, public policies, climate and sustainability roadmaps, and practical action plans.</p>
+      </article>
+      <article class="capability">
+        <h3>Project Development &amp; Implementation</h3>
+        <p>Project design, funding strategies, resource mobilization, implementation support and performance evaluation.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="clients" id="clients" aria-labelledby="clients-title">
+    <div class="wrap audience-spread">
+      <h2 id="clients-title">Who we work with</h2>
+      <div class="audiences">
+        <article><h3>Institutions</h3><p>Governments, international organizations, development banks, foundations, think tanks and nonprofits.</p></article>
+        <article><h3>Businesses</h3><p>Companies seeking to manage risks, identify opportunities, develop effective strategies and improve operational and environmental performance.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap about section" aria-labelledby="about-title">
+    <div class="section-side"><h2 id="about-title">About us</h2></div>
+    <div class="about-positioning">
+      <p>Ockham Bayes brings together scientific expertise, strategic thinking and practical experience to address complex challenges across sectors.</p>
+    </div>
+    <div class="leadership-profiles">
+      <article class="leader-profile">
+        <div class="leader-identity">
+          <h3><a class="leader-link" href="https://www.linkedin.com/in/jjcastillol/" aria-label="Juan J. Castillo on LinkedIn">Juan J. Castillo</a></h3>
+          <p class="leader-role">Founding Partner</p>
+        </div>
+        <p class="leader-experience">Over 20 years of experience in environmental, climate and health advisory, including extensive technical cooperation across Latin America and the Caribbean.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+    <div><h2 id="contact-title">Have a project in mind?</h2><p>Let’s start a conversation.</p></div>
+    <button type="button" class="inquiry-button open-inquiry">Start a conversation</button>
+    <noscript><a href="mailto:hello@ockhambayes.com">Email Ockham Bayes</a></noscript>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <a class="wordmark footer-wordmark" href="#top" aria-label="Ockham Bayes home"><span>Ockham</span> <span>Bayes</span></a>
+  <div class="footer-details"><span>© 2026 Ockham Bayes</span><a href="/privacy">Privacy notice</a><a href="#top" class="top-link">Back to top</a></div>
+</footer>
+
+<dialog id="inquiry-dialog" aria-labelledby="inquiry-title">
+  <div class="dialog-inner">
+    <header class="dialog-header"><h2 id="inquiry-title">Start a conversation</h2><button type="button" class="close-dialog" aria-label="Close inquiry form">×</button></header>
+    <p class="dialog-intro">Tell us about your project.</p>
+    <form id="inquiry-form" name="contact" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contact">
+      <p hidden><label>Leave this field empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="fields">
+        <label>Name<input name="name" autocomplete="name" maxlength="150" required placeholder="Full name"></label>
+        <label>Organization (optional)<input name="organization" autocomplete="organization" maxlength="200" placeholder="Organization name"></label>
+        <label class="field-wide">Email<input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.com"></label>
+        <label class="field-wide">Project or inquiry<textarea name="message" rows="4" maxlength="5000" required placeholder="How can we help?"></textarea></label>
+      </div>
+      <div class="form-action"><button class="inquiry-button" type="submit">Send inquiry</button>
+        <p class="form-note">We use your information to respond to your inquiry. Read our <a href="/privacy">privacy notice</a>.</p>
+        <p id="form-status" class="form-note" role="status" aria-live="polite"></p></div>
+    </form>
+    <div id="inquiry-success" hidden>
+      <h3 tabindex="-1">Thank you for your inquiry.</h3>
+      <p>Your message has been received. We look forward to connecting.</p>
+      <button type="button" class="secondary-button finish-inquiry">Close</button>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
