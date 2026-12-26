@@ -64,7 +64,7 @@ nav a:last-child{border-bottom:1px solid var(--bronze);padding-block:10px 5px;ma
 .hero h1 span{display:block;white-space:nowrap}
 .hero-keyline{display:block;height:2px;width:61px;background:var(--bronze);margin-top:23px}
 .hero-deck{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start;gap:0;margin-top:28px}
-.hero-deck .lead{grid-column:1/6;color:var(--petrol);font:400 clamp(1.25rem,1.75vw,1.55rem)/1.42 var(--serif);font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0;letter-spacing:-.006em;padding-right:27px}
+.hero-deck .lead{grid-column:1/6;color:var(--petrol);font:400 clamp(1.25rem,1.75vw,1.55rem)/1.42 Georgia,"Times New Roman",serif;font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0;letter-spacing:0;padding-right:27px}
 .deck-detail{grid-column:7/13;padding-left:15px;max-width:620px}
 .deck-detail p{color:var(--muted);line-height:1.65}
 .conversation-link{display:inline-block;margin-top:16px;padding:6px 0 4px;color:var(--petrol);font-size:.97rem;font-weight:700;border-bottom:2px solid var(--bronze);text-decoration:none!important}
